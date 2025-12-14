@@ -1,0 +1,9 @@
+Cascading Style Sheet (CSS)
+
+1) Inline CSS : <h1 style="property:value"> Header </h1>
+
+2) Internal CSS : <style> selector property: value </style>
+
+3) External CSS : <link> + CSS File
+
+INLINE>INTERNAL>EXTERNAL

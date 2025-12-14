@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Links</title>
+
+	<style>
+			a:link
+			{
+				color: 	dimgrey;
+				background-color: plum;
+				text-decoration: none;
+			}
+
+			a:visited
+			{
+				color: rebeccapurple;
+				background-color: mistyrose;
+				text-decoration: underline;
+			}
+
+			a:active
+			{
+				background-color: pink;
+			}
+
+			a:hover
+			{
+
+				color: saddlebrown;
+			}
+
+	</style>
+
+</head>
+<body>
+
+	<h3>Internal Link</h3>
+	<a href="html_images.html">HTML Images</a>
+
+	<h3>External Link</h3>
+	<a href="https://zuscoffee.com/">Choose your favourite drink</a>
+
+	<h3>Target Attribute</h3>
+
+	<a href="https://shopee.com.my/" target="_self">Visit Here</a>
+
+	<a href="html_images.html" target="_blank">HTML Images</a>
+
+	<h3>Image as Link</h3>
+	<a href="html_style.html" target="_blank" title="HTML Style Description"> <img	src="button/button_home.png"></a>
+
+	<h3>Button as Links</h3>
+	<button onclick="document.location='html_images.html'">HTML Image</button>
+
+	<h3></h3>
+
+
+
+</body>
+</html>

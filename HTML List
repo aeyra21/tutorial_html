@@ -1,0 +1,13 @@
+HTML List
+
+1) Unordered List (ul) - disc, circle, square, none
+
+<ul>
+	<li> </li>
+</ul>
+
+2) Ordered List (ol) -1, A, a, I, i
+
+<ol>
+	<li> </li>
+</ol>
